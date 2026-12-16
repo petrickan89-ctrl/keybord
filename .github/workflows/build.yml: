@@ -1,0 +1,25 @@
+voice-keyboard/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── .gitignore
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+├── gradlew                      ← появится после `gradle wrapper`
+├── gradlew.bat                  ← появится после `gradle wrapper`
+├── gradle/
+│   └── wrapper/
+│       ├── gradle-wrapper.jar   ← бинарник, генерируется, не в чат
+│       └── gradle-wrapper.properties
+└── app/
+    ├── build.gradle.kts
+    ├── proguard-rules.pro
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── java/com/example/voicekeyboard/
+        │   ├── MainActivity.kt
+        │   └── VoiceKeyboardService.kt
+        └── res/
+            ├── values/strings.xml
+            └── xml/method.xml
